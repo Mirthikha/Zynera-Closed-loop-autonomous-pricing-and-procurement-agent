@@ -1,0 +1,7 @@
+# Owner-controlled safety limits. Placeholder values: edit freely.
+currency: INR
+min_margin_pct: 10
+max_auto_price_swing_pct: 5
+max_price_increase_hard_cap_pct: 20
+clearance_min_price_pct_of_cost: 60
+auto_po_budget_cap: 5000

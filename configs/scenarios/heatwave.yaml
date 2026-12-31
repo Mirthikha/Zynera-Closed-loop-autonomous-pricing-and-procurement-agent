@@ -1,0 +1,15 @@
+scenario_id: heatwave
+name: Summer Heatwave
+description: Rising temperatures spike beverage demand while tightening perishable turnaround.
+total_ticks: 6
+weather_condition: hot
+base_weather_multiplier: 1.0
+shocks:
+  - tick: 2
+    sku_ids: [cold_drink, milk]
+    weather_multiplier: 1.55
+    label: Heatwave starts — cold drink & milk demand surge +55%
+  - tick: 4
+    sku_ids: [cold_drink]
+    weather_multiplier: 1.75
+    label: Peak heat — beverage demand at +75%

@@ -1,0 +1,15 @@
+scenario_id: winter_chill
+name: Winter Chill
+description: Dropping temperatures boost hot beverages, soups, and skincare while slowing cold drinks.
+total_ticks: 6
+weather_condition: cool
+base_weather_multiplier: 1.0
+shocks:
+  - tick: 2
+    sku_ids: [ginger_tea, instant_soup, lip_balm]
+    weather_multiplier: 1.45
+    label: Cool wave hits — tea, soup & lip balm demand +45%
+  - tick: 4
+    sku_ids: [ginger_tea, instant_soup]
+    weather_multiplier: 1.65
+    label: Peak winter evening — hot beverages & soups +65%

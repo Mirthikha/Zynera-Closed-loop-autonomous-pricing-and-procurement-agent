@@ -1,0 +1,15 @@
+scenario_id: cost_spike
+name: Wholesale Cost Spike
+description: Supplier prices jump sharply, testing margin floors and gouging caps.
+total_ticks: 6
+weather_condition: mild
+base_weather_multiplier: 1.0
+shocks:
+  - tick: 2
+    sku_ids: [milk, rice]
+    cost_multiplier: 1.25
+    label: Dairy and grain wholesale costs jump +25%
+  - tick: 4
+    sku_ids: [milk]
+    cost_multiplier: 1.35
+    label: Second milk cost surge (+35% vs baseline)

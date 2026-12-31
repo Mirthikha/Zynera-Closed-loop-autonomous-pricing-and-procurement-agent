@@ -1,0 +1,15 @@
+scenario_id: expiry_evening
+name: Evening Expiry Clearance
+description: Perishables near expiry require clearance markdowns without breaking the clearance floor.
+total_ticks: 6
+weather_condition: pleasant
+base_weather_multiplier: 1.0
+shocks:
+  - tick: 2
+    sku_ids: [milk, bread]
+    days_to_expiry_override: 0.75
+    label: Milk and bread approaching same-day expiry
+  - tick: 4
+    sku_ids: [bread]
+    days_to_expiry_override: 0.4
+    label: Critical evening window for bread stock

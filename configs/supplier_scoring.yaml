@@ -1,0 +1,12 @@
+# Weights must sum to 1.0. Placeholder values: edit freely.
+weights:
+  price: 0.40
+  defect: 0.25
+  on_time: 0.20
+  speed: 0.15
+
+# Defect rate at which the quality score drops to 0.
+defect_zero_score_pct: 10
+
+# Lead time at which the speed score drops to 0.
+lead_time_zero_score_days: 7

@@ -1,0 +1,2 @@
+# One of: ceil | floor | nearest
+rounding: ceil

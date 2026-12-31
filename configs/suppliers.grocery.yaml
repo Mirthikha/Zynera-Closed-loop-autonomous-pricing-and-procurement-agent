@@ -1,0 +1,94 @@
+suppliers:
+  - supplier_id: sup_fast
+    name: RapidFresh Wholesale
+    lead_time_days: 1
+    defect_rate_pct: 0.5
+    on_time_rate_pct: 97
+    approved: true
+    offers:
+      - sku_id: milk
+        unit_price: 42
+        available_qty: 500
+      - sku_id: bread
+        unit_price: 30
+        available_qty: 400
+      - sku_id: cold_drink
+        unit_price: 24
+        available_qty: 600
+      - sku_id: rice
+        unit_price: 95
+        available_qty: 400
+
+  - supplier_id: sup_value
+    name: BulkMart Traders
+    lead_time_days: 4
+    defect_rate_pct: 3.5
+    on_time_rate_pct: 88
+    approved: true
+    offers:
+      - sku_id: milk
+        unit_price: 38
+        available_qty: 600
+      - sku_id: bread
+        unit_price: 27
+        available_qty: 500
+      - sku_id: cold_drink
+        unit_price: 21
+        available_qty: 800
+      - sku_id: rice
+        unit_price: 88
+        available_qty: 600
+
+  - supplier_id: sup_unvetted
+    name: FlashSpot Distributors
+    lead_time_days: 1
+    defect_rate_pct: 1.5
+    on_time_rate_pct: 92
+    approved: false
+    offers:
+      - sku_id: milk
+        unit_price: 39
+        available_qty: 300
+      - sku_id: cold_drink
+        unit_price: 20
+        available_qty: 500
+
+  - supplier_id: sup_fast
+    name: QuickMart Wholesale (Trusted)
+    approved: true
+    lead_time_days: 1
+    on_time_rate_pct: 95
+    defect_rate_pct: 2
+    offers:
+      - sku_id: ginger_tea
+        unit_price: 90
+        available_qty: 100
+      - sku_id: instant_soup
+        unit_price: 42
+        available_qty: 120
+      - sku_id: lip_balm
+        unit_price: 35
+        available_qty: 80
+      - sku_id: umbrella
+        unit_price: 165
+        available_qty: 40
+
+  - supplier_id: sup_online_backup
+    name: GlobalB2B Spot Supplier (New / Unvetted)
+    approved: false
+    lead_time_days: 2
+    on_time_rate_pct: 80
+    defect_rate_pct: 4
+    offers:
+      - sku_id: ginger_tea
+        unit_price: 88
+        available_qty: 150
+      - sku_id: instant_soup
+        unit_price: 40
+        available_qty: 150
+      - sku_id: lip_balm
+        unit_price: 34
+        available_qty: 100
+      - sku_id: umbrella
+        unit_price: 160
+        available_qty: 50

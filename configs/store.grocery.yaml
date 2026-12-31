@@ -1,0 +1,8 @@
+store_id: freshmart-01
+name: FreshMart Neighborhood Grocery
+currency: INR
+region_multiplier: 1.0
+starting_cash: 25000
+demand_horizon_days: 2
+default_safety_stock: 15
+target_margin_pct: 22
