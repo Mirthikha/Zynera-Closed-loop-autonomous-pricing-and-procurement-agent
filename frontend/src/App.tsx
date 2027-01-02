@@ -375,7 +375,6 @@ export default function App() {
   const isFinished = state.clock.tick >= state.clock.total_ticks;
 
   const autoCount = audit_logs.filter((l) => l.verdict === "auto").length;
-  const blockCount = audit_logs.filter((l) => l.verdict === "block").length;
 
   const cartLines = Object.entries(cart)
     .map(([skuId, qty]) => {
